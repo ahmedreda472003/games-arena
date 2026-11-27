@@ -1,0 +1,442 @@
+/* ^globale */
+
+*{
+    scroll-margin-top: 75px;
+}
+
+
+:root {
+  --primary-color: #cbfe1c;
+}
+
+.text-primary-1 {
+  color: var(--primary-color);
+}
+
+.bg-main {
+  background-color: var(--primary-color);
+}
+
+.border-gray-globale {
+  border: 1px solid #364153;
+}
+
+.line-1 {
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--primary-color));
+}
+.line-2 {
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(to left, transparent, var(--primary-color));
+}
+
+.bg-navy-blue {
+  background-color: #101726;
+}
+
+.bg-navy {
+  background-color: #1e2939;
+}
+
+.bg-yellow-and-green {
+  background: linear-gradient(to left, #18e072, var(--primary-color) 60%);
+}
+
+/*^ start navbar */
+
+.navbar-brand,
+.navbar-brand:hover {
+  color: var(--primary-color);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+  color: var(--primary-color);
+}
+
+.navbar {
+  border-bottom: 1px solid #364153;
+}
+
+.nav-link {
+  color: white;
+}
+
+.navbar-nav {
+  --bs-nav-link-hover-color: white;
+}
+
+.btn-yellow {
+  --bs-btn-color: #000;
+  --bs-btn-bg: var(--primary-color);
+  --bs-btn-border-color: var(--primary-color);
+
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #c9fe1cc4;
+  --bs-btn-hover-border-color: #c9fe1cc4;
+
+  --bs-btn-active-bg: var(--primary-color);
+  --bs-btn-active-border-color: var(--primary-color);
+    --bs-btn-active-color: #000000;
+
+  --bs-btn-disabled-color: #000;
+  --bs-btn-disabled-bg: var(--primary-color);
+  --bs-btn-disabled-border-color: var(--primary-color);
+  
+}
+
+
+.btn-yellow {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-yellow::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right bottom,transparent,rgba(255, 255, 255, 0.5),transparent);
+    transition: left 600ms ease;
+}
+
+.btn-yellow:hover::before {
+    left: 150%;
+}
+
+
+/*^ start hero section */
+
+.hero-section {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)),
+    url(../images/hero-bg.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-section img {
+  border: 5px solid var(--primary-color);
+  width: 90%;
+  height: 100%;
+}
+
+
+
+.btn-yellow-2 {
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-color: #0c0c0c;
+    --bs-btn-hover-bg: var(--primary-color);
+    --bs-btn-hover-border-color: var(--primary-color);
+    --bs-btn-active-color: #000000;
+    --bs-btn-active-border-color: var(--primary-color);
+}
+
+.btn-yellow-2:hover {
+ background-color: var(--primary-color) !important ;
+}
+
+
+
+.btn-yellow-2 {
+    
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-yellow-2::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(to right bottom,transparent,rgba(255, 255, 255, 0.5),transparent);
+    transition: left 600ms ease;
+}
+
+.btn-yellow-2:hover::before {
+    left: 150%;
+}
+
+
+
+
+/*^ start our games */
+
+.our-games .card .top-card-content {
+  position: absolute;
+  top: -100%;
+  transition: top 300ms;
+}
+
+.our-games .card h3 {
+  position: absolute;
+  bottom: -100%;
+  transition: bottom 300ms;
+}
+
+.our-games .card:hover .top-card-content {
+  top: 0;
+}
+
+.our-games .card:hover h3 {
+  bottom: 0;
+}
+
+.our-games .card {
+  border: 2px solid transparent;
+}
+
+.our-games .card:hover {
+  cursor: pointer;
+  border: 2px solid var(--primary-color);
+}
+
+.our-games .card img {
+  transition: transform 300ms;
+}
+
+.our-games .card:hover img {
+  transform: scale(1.05);
+}
+
+.our-games .layer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--primary-color), transparent 50%);
+  opacity: 0;
+  transition: opacity 300ms ease;
+  border-radius: 30px;
+}
+
+.our-games .layer:hover::before {
+  opacity: 0.7;
+}
+
+.btn-outline-light-carousel {
+  --bs-btn-color: #f8f9fa;
+  --bs-btn-border-color: #f8f9fa;
+  --bs-btn-hover-color: #000;
+  --bs-btn-hover-bg: #000;
+  --bs-btn-hover-border-color: var(--primary-color);
+  --bs-btn-focus-shadow-rgb: 248, 249, 250;
+  --bs-btn-active-color: #000;
+  --bs-btn-active-bg: #000;
+  --bs-btn-active-border-color: var(--primary-color);
+  --bs-btn-disabled-color: #f8f9fa;
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: #f8f9fa;
+  --bs-gradient: none;
+}
+
+.our-games button.btn-outline-light-carousel i.fa-arrow-right,
+.our-games button.btn-outline-light-carousel i.fa-arrow-left {
+  color: #99a1af;
+}
+
+.our-games button.btn-outline-light-carousel:hover i.fa-arrow-right,
+.our-games button.btn-outline-light-carousel:hover i.fa-arrow-left {
+  color: var(--primary-color);
+}
+
+
+
+
+/*^ start what we do  */
+
+.what-we-do .card {
+  background-color: #1a1a1a;
+  border: 1px solid #99a1af18;
+  transition: border 200ms;
+  height: 300px;
+}
+
+.what-we-do .card i {
+  background-color: #1e2939;
+  color: var(--primary-color);
+  transition:
+    background-color 200ms,
+    color 200ms;
+}
+
+.what-we-do .card:hover {
+  border: 1px solid var(--primary-color);
+}
+
+.what-we-do .card:hover i {
+  background-color: var(--primary-color);
+  color: black;
+}
+
+.what-we-do .card::before {
+  content: "";
+  position: absolute;
+  /* top: 15px;
+    left: 15px; */
+  bottom: 100%;
+  right: 100%;
+  border-top: 24px solid var(--primary-color);
+  border-right: 24px solid transparent;
+  transition: 0.3s;
+}
+
+.what-we-do .card::after {
+  content: "";
+  position: absolute;
+  /* bottom: 15px;
+    right: 15px; */
+  top: 100%;
+  left: 100%;
+  border-bottom: 24px solid var(--primary-color);
+  border-left: 24px solid transparent;
+  transition: 0.3s;
+}
+
+.what-we-do .card:hover::before {
+  bottom: 85%;
+  right: 85%;
+}
+
+.what-we-do .card:hover::after {
+  top: 85%;
+  left: 85%;
+}
+
+.what-we-do .line-section-game {
+  width: 50%;
+  height: 2px;
+  background: linear-gradient(
+    to left,
+    #000 1%,
+    var(--primary-color) 6% 95%,
+    #000
+  );
+  box-shadow:
+    0 0 5px var(--primary-color),
+    0 0 10px var(--primary-color),
+    0 0 20px rgba(203, 254, 28, 0.3);
+}
+
+.what-we-do .animation-section {
+  background: radial-gradient(circle, var(--primary-color), transparent 80%);
+}
+
+.what-we-do .animation-section img {
+  width: 100%;
+}
+
+.animation-section div:first-child {
+  animation: move-left 15s linear infinite;
+}
+
+.animation-section div:nth-child(2) {
+  animation: move-right 15s linear infinite;
+}
+
+@keyframes move-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes move-right {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/*^ start our team   */
+
+.our-team .text-rotate {
+  transform: rotate(90deg);
+}
+
+
+
+.our-team .layer {
+    position: absolute;
+    inset: 0;
+    background: #00000071;
+    backdrop-filter: grayscale(100%);
+    z-index: 100;
+    transition: transform 500ms ;
+}
+
+.our-team .card:hover .layer {
+    transform: translateY(-100%);
+}
+
+
+
+
+
+
+
+.our-team .card .card-body {
+  position: absolute;
+  inset: 0;
+}
+
+.font-12 {
+  font-size: 12px;
+}
+.font-14 {
+  font-size: 14px;
+}
+
+
+
+/*^ start contact us   */
+
+.form-control:focus,
+.form-select:focus {
+  color: white;
+  background-color: #364153;
+  border: 2px solid var(--primary-color);
+  box-shadow: none;
+  outline-offset: 2px;
+}
+
+.form-control,
+.form-select {
+  background-color: #364153;
+  border: 2px solid rgba(255, 255, 255, 0.205);
+}
+
+.form-control::placeholder {
+  color: #f9f7fc93;
+}
+
+.form-select {
+  color: #f9f7fc93;
+}
+
+/* .content-us .icon i:hover{
+    background-color: #273B20;
+} */
+
+/*^ start footer   */
+
+.footer .icon i {
+  color: rgba(255, 255, 255, 0.466);
+}
+
+.footer li:hover,
+.footer .icon i:hover {
+  color: var(--primary-color);
+  cursor: pointer;
+}

@@ -1,0 +1,37 @@
+
+/* Small devices */
+@media (max-width: 575.98px) {
+/*^ start what we do  */
+
+.what-we-do .animation-section img{
+    width: 50px ;
+}
+
+}
+
+/* Medium devices */
+@media (max-width: 767.98px) {
+/*^ start what we do  */
+
+.what-we-do .animation-section img{
+    width: 100px ;
+    
+}
+}
+
+
+
+/* Large devices */
+@media (max-width: 991.98px) {
+
+}
+
+/* Extra large devices */
+@media (max-width: 1199.98px) {
+
+}
+
+/* Extra extra large devices */
+@media (max-width: 1399.98px) {
+
+}
