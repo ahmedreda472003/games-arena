@@ -299,13 +299,13 @@
 }
 
 .what-we-do .card:hover::before {
-  bottom: 85%;
-  right: 85%;
+    bottom: calc(100% - 40px);
+    right: calc(100% - 40px);
 }
 
 .what-we-do .card:hover::after {
-  top: 85%;
-  left: 85%;
+    top: calc(100% - 40px);
+    left: calc(100% - 40px);
 }
 
 .what-we-do .line-section-game {
